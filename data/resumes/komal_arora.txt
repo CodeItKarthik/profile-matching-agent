@@ -1,0 +1,19 @@
+Komal Arora
+Role: Fresh Graduate Trainee
+Total Experience: 0 years
+Location: Bengaluru, India
+Email: komal_arora@example.com
+
+SUMMARY
+Results-driven Fresh Graduate Trainee with 0 years of hands-on industry experience specializing in C, Python, HTML, CSS.
+
+TECHNICAL SKILLS
+C, Python, HTML, CSS, Git
+
+EXPERIENCE
+- Fresh Graduate Trainee at PayGrid Solutions (1 yrs)
+  * Recent Computer Science graduate seeking entry-level software roles.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+
+EDUCATION
+B.Sc in Computer Science

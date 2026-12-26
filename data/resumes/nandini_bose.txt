@@ -1,0 +1,22 @@
+Nandini Bose
+Role: Vue.js Frontend Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: nandini_bose@example.com
+
+SUMMARY
+Results-driven Vue.js Frontend Developer with 4 years of hands-on industry experience specializing in Vue.js, Nuxt.js, JavaScript, Pinia.
+
+TECHNICAL SKILLS
+Vue.js, Nuxt.js, JavaScript, Pinia, Tailwind CSS
+
+EXPERIENCE
+- Vue.js Frontend Developer at OrbitStack Software (2 yrs)
+  * 4 years building e-commerce storefronts with Vue and Nuxt; no React or TypeScript.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at MetricFlow Inc. (2 yrs)
+  * Built core application modules using Vue.js, Nuxt.js, JavaScript.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

@@ -1,0 +1,22 @@
+Aditya Patil
+Role: Full Stack Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: aditya_patil@example.com
+
+SUMMARY
+Results-driven Full Stack Developer with 4 years of hands-on industry experience specializing in React, Node.js, Express, MongoDB.
+
+TECHNICAL SKILLS
+React, Node.js, Express, MongoDB, JavaScript, AWS
+
+EXPERIENCE
+- Full Stack Developer at CloudPulse Systems (2 yrs)
+  * 4 years MERN stack developer; solid React and AWS skills, but backend-heavy and minimal TypeScript.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at BluePeak Commerce (2 yrs)
+  * Built core application modules using React, Node.js, Express.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

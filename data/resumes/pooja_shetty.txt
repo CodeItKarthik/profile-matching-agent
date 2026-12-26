@@ -1,0 +1,19 @@
+Pooja Shetty
+Role: Frontend Engineer
+Total Experience: 2.5 years
+Location: Bengaluru, India
+Email: pooja_shetty@example.com
+
+SUMMARY
+Results-driven Frontend Engineer with 2.5 years of hands-on industry experience specializing in React, TypeScript, Redux, Jest.
+
+TECHNICAL SKILLS
+React, TypeScript, Redux, Jest, CSS Modules
+
+EXPERIENCE
+- Frontend Engineer at Veloce AI (1 yrs)
+  * 2.5 years building enterprise React + TypeScript portals; close to the 3-year mark.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+
+EDUCATION
+B.Tech in Computer Science

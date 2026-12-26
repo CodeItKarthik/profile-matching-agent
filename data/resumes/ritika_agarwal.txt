@@ -1,0 +1,22 @@
+Ritika Agarwal
+Role: Product Manager
+Total Experience: 6 years
+Location: Bengaluru, India
+Email: ritika_agarwal@example.com
+
+SUMMARY
+Results-driven Product Manager with 6 years of hands-on industry experience specializing in Agile, Scrum, Roadmapping, SQL.
+
+TECHNICAL SKILLS
+Agile, Scrum, Roadmapping, SQL, A/B Testing, Jira
+
+EXPERIENCE
+- Product Manager at BluePeak Commerce (3 yrs)
+  * 6 years leading B2B SaaS product strategy and user research.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at CloudPulse Systems (3 yrs)
+  * Built core application modules using Agile, Scrum, Roadmapping.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Sc in Computer Science

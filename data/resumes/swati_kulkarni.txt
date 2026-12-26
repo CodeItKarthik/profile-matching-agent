@@ -1,0 +1,22 @@
+Swati Kulkarni
+Role: Data Scientist
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: swati_kulkarni@example.com
+
+SUMMARY
+Results-driven Data Scientist with 4 years of hands-on industry experience specializing in Python, PyTorch, Pandas, SQL.
+
+TECHNICAL SKILLS
+Python, PyTorch, Pandas, SQL, Scikit-learn, MLflow
+
+EXPERIENCE
+- Data Scientist at Veloce AI (2 yrs)
+  * 4 years building churn prediction and NLP models.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (2 yrs)
+  * Built core application modules using Python, PyTorch, Pandas.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

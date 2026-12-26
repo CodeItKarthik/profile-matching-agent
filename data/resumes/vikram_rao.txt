@@ -1,0 +1,22 @@
+Vikram Rao
+Role: Full Stack Frontend-Focused Engineer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: vikram_rao@example.com
+
+SUMMARY
+Results-driven Full Stack Frontend-Focused Engineer with 4 years of hands-on industry experience specializing in React, TypeScript, GraphQL, AWS.
+
+TECHNICAL SKILLS
+React, TypeScript, GraphQL, AWS, PostgreSQL, Docker
+
+EXPERIENCE
+- Full Stack Frontend-Focused Engineer at CloudPulse Systems (2 yrs)
+  * Developed customer-facing fintech workflows in React/TypeScript with automated end-to-end testing.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at NexaData Labs (2 yrs)
+  * Built core application modules using React, TypeScript, GraphQL.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

@@ -1,0 +1,22 @@
+Arjun Malhotra
+Role: Mobile React Native Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: arjun_malhotra@example.com
+
+SUMMARY
+Results-driven Mobile React Native Developer with 4 years of hands-on industry experience specializing in React Native, JavaScript, iOS, Android.
+
+TECHNICAL SKILLS
+React Native, JavaScript, iOS, Android, Firebase, Expo
+
+EXPERIENCE
+- Mobile React Native Developer at CloudPulse Systems (2 yrs)
+  * 4 years shipping consumer mobile apps; limited web browser DOM, Next.js, or web performance experience.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (2 yrs)
+  * Built core application modules using React Native, JavaScript, iOS.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

@@ -1,0 +1,22 @@
+Divya Hegde
+Role: Software Engineer
+Total Experience: 3 years
+Location: Bengaluru, India
+Email: divya_hegde@example.com
+
+SUMMARY
+Results-driven Software Engineer with 3 years of hands-on industry experience specializing in React, TypeScript, REST APIs, Git.
+
+TECHNICAL SKILLS
+React, TypeScript, REST APIs, Git, Bootstrap
+
+EXPERIENCE
+- Software Engineer at CloudPulse Systems (1 yrs)
+  * Meets 3 years React + TypeScript baseline, but lacks Next.js, GraphQL, AWS, and large-scale architecture depth.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (2 yrs)
+  * Built core application modules using React, TypeScript, REST APIs.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Sc in Computer Science

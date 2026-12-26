@@ -1,0 +1,22 @@
+Manish Tiwari
+Role: DevOps & Cloud Engineer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: manish_tiwari@example.com
+
+SUMMARY
+Results-driven DevOps & Cloud Engineer with 5 years of hands-on industry experience specializing in AWS, Terraform, Kubernetes, Jenkins.
+
+TECHNICAL SKILLS
+AWS, Terraform, Kubernetes, Jenkins, Linux, Prometheus
+
+EXPERIENCE
+- DevOps & Cloud Engineer at CloudPulse Systems (2 yrs)
+  * 5 years managing multi-region AWS infrastructure and CI/CD pipelines.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at Veloce AI (3 yrs)
+  * Built core application modules using AWS, Terraform, Kubernetes.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

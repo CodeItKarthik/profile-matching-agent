@@ -1,0 +1,22 @@
+Gaurav Mishra
+Role: C++ Systems Engineer
+Total Experience: 7 years
+Location: Bengaluru, India
+Email: gaurav_mishra@example.com
+
+SUMMARY
+Results-driven C++ Systems Engineer with 7 years of hands-on industry experience specializing in C++, Linux, Multithreading, CMake.
+
+TECHNICAL SKILLS
+C++, Linux, Multithreading, CMake, Networking
+
+EXPERIENCE
+- C++ Systems Engineer at PayGrid Solutions (3 yrs)
+  * 7 years developing embedded and low-latency trading engines.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at NexaData Labs (4 yrs)
+  * Built core application modules using C++, Linux, Multithreading.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

@@ -1,0 +1,22 @@
+Aarav Sharma
+Role: Senior Frontend Engineer
+Total Experience: 6 years
+Location: Bengaluru, India
+Email: aarav_sharma@example.com
+
+SUMMARY
+Results-driven Senior Frontend Engineer with 6 years of hands-on industry experience specializing in React, TypeScript, Next.js, GraphQL.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, GraphQL, AWS, Redux, Tailwind CSS
+
+EXPERIENCE
+- Senior Frontend Engineer at CloudPulse Systems (3 yrs)
+  * Led frontend architecture for a high-traffic SaaS analytics platform, cutting page load time by 42%.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (3 yrs)
+  * Built core application modules using React, TypeScript, Next.js.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

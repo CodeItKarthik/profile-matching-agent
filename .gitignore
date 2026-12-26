@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Chroma vector database (auto-generated on run)
+chroma_db/
+
+# macOS system files & demo recordings
+.DS_Store
+*.mov
+*.mp4

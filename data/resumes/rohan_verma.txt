@@ -1,0 +1,22 @@
+Rohan Verma
+Role: Frontend Tech Lead
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: rohan_verma@example.com
+
+SUMMARY
+Results-driven Frontend Tech Lead with 5 years of hands-on industry experience specializing in React, TypeScript, AWS, GraphQL.
+
+TECHNICAL SKILLS
+React, TypeScript, AWS, GraphQL, Node.js, Cypress
+
+EXPERIENCE
+- Frontend Tech Lead at CloudPulse Systems (2 yrs)
+  * Built real-time collaborative dashboards in React and TypeScript backed by AWS AppSync and GraphQL.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at PayGrid Solutions (3 yrs)
+  * Built core application modules using React, TypeScript, AWS.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

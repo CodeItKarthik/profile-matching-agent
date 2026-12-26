@@ -1,0 +1,22 @@
+Suresh Naidu
+Role: PHP Laravel Developer
+Total Experience: 6 years
+Location: Bengaluru, India
+Email: suresh_naidu@example.com
+
+SUMMARY
+Results-driven PHP Laravel Developer with 6 years of hands-on industry experience specializing in PHP, Laravel, MySQL, jQuery.
+
+TECHNICAL SKILLS
+PHP, Laravel, MySQL, jQuery, Bootstrap
+
+EXPERIENCE
+- PHP Laravel Developer at BluePeak Commerce (3 yrs)
+  * 6 years maintaining legacy CMS and e-commerce portals.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at PayGrid Solutions (3 yrs)
+  * Built core application modules using PHP, Laravel, MySQL.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

@@ -1,0 +1,22 @@
+Deepak Gupta
+Role: Backend Python Engineer
+Total Experience: 6 years
+Location: Bengaluru, India
+Email: deepak_gupta@example.com
+
+SUMMARY
+Results-driven Backend Python Engineer with 6 years of hands-on industry experience specializing in Python, Django, FastAPI, PostgreSQL.
+
+TECHNICAL SKILLS
+Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS
+
+EXPERIENCE
+- Backend Python Engineer at PayGrid Solutions (3 yrs)
+  * 6 years designing distributed microservices and REST APIs; no frontend or React background.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (3 yrs)
+  * Built core application modules using Python, Django, FastAPI.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

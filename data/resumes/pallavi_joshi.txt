@@ -1,0 +1,22 @@
+Pallavi Joshi
+Role: Business Analyst
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: pallavi_joshi@example.com
+
+SUMMARY
+Results-driven Business Analyst with 4 years of hands-on industry experience specializing in Excel, Power BI, SQL, Requirements Gathering.
+
+TECHNICAL SKILLS
+Excel, Power BI, SQL, Requirements Gathering, Tableau
+
+EXPERIENCE
+- Business Analyst at NexaData Labs (2 yrs)
+  * 4 years translating business metrics into executive dashboards.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at BluePeak Commerce (2 yrs)
+  * Built core application modules using Excel, Power BI, SQL.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

@@ -1,0 +1,22 @@
+Rahul Chatterjee
+Role: Angular Frontend Developer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: rahul_chatterjee@example.com
+
+SUMMARY
+Results-driven Angular Frontend Developer with 5 years of hands-on industry experience specializing in Angular, TypeScript, RxJS, NgRx.
+
+TECHNICAL SKILLS
+Angular, TypeScript, RxJS, NgRx, HTML5, SCSS
+
+EXPERIENCE
+- Angular Frontend Developer at MetricFlow Inc. (2 yrs)
+  * 5 years specializing exclusively in Angular enterprise apps; zero React experience.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at Veloce AI (3 yrs)
+  * Built core application modules using Angular, TypeScript, RxJS.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

@@ -1,0 +1,22 @@
+Kavya Kulkarni
+Role: Frontend Engineer II
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: kavya_kulkarni@example.com
+
+SUMMARY
+Results-driven Frontend Engineer II with 4 years of hands-on industry experience specializing in React, TypeScript, AWS, Jest.
+
+TECHNICAL SKILLS
+React, TypeScript, AWS, Jest, React Query, SCSS
+
+EXPERIENCE
+- Frontend Engineer II at Veloce AI (2 yrs)
+  * Built reusable component libraries and state management layers for enterprise B2B workflows.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at MetricFlow Inc. (2 yrs)
+  * Built core application modules using React, TypeScript, AWS.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

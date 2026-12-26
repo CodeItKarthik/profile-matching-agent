@@ -1,0 +1,22 @@
+Priya Nair
+Role: Staff UI Engineer
+Total Experience: 7 years
+Location: Bengaluru, India
+Email: priya_nair@example.com
+
+SUMMARY
+Results-driven Staff UI Engineer with 7 years of hands-on industry experience specializing in React, TypeScript, Next.js, GraphQL.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, GraphQL, Jest, Webpack, Docker
+
+EXPERIENCE
+- Staff UI Engineer at BluePeak Commerce (3 yrs)
+  * Architected a micro-frontend design system used across 12 product squads and mentored 8 engineers.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at CloudPulse Systems (4 yrs)
+  * Built core application modules using React, TypeScript, Next.js.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

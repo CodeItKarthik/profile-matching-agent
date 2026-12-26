@@ -1,0 +1,19 @@
+Varun Kapoor
+Role: Junior Web Designer
+Total Experience: 1 years
+Location: Bengaluru, India
+Email: varun_kapoor@example.com
+
+SUMMARY
+Results-driven Junior Web Designer with 1 years of hands-on industry experience specializing in HTML5, CSS3, JavaScript, Figma.
+
+TECHNICAL SKILLS
+HTML5, CSS3, JavaScript, Figma, WordPress
+
+EXPERIENCE
+- Junior Web Designer at NexaData Labs (1 yrs)
+  * 1 year creating marketing landing pages and WordPress themes.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+
+EDUCATION
+M.Tech in Software Systems

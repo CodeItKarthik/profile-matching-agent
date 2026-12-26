@@ -1,0 +1,22 @@
+Abhishek Das
+Role: Backend Go Engineer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: abhishek_das@example.com
+
+SUMMARY
+Results-driven Backend Go Engineer with 5 years of hands-on industry experience specializing in Golang, gRPC, PostgreSQL, Docker.
+
+TECHNICAL SKILLS
+Golang, gRPC, PostgreSQL, Docker, AWS, Redis
+
+EXPERIENCE
+- Backend Go Engineer at CloudPulse Systems (2 yrs)
+  * 5 years building low-latency payment gateways in Go.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at OrbitStack Software (3 yrs)
+  * Built core application modules using Golang, gRPC, PostgreSQL.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

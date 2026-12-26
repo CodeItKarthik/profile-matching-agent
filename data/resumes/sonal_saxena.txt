@@ -1,0 +1,22 @@
+Sonal Saxena
+Role: UI/UX Designer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: sonal_saxena@example.com
+
+SUMMARY
+Results-driven UI/UX Designer with 5 years of hands-on industry experience specializing in Figma, Adobe XD, User Research, Wireframing.
+
+TECHNICAL SKILLS
+Figma, Adobe XD, User Research, Wireframing, Prototyping
+
+EXPERIENCE
+- UI/UX Designer at OrbitStack Software (2 yrs)
+  * 5 years crafting design systems and interactive prototypes.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at BluePeak Commerce (3 yrs)
+  * Built core application modules using Figma, Adobe XD, User Research.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

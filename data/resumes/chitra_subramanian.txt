@@ -1,0 +1,22 @@
+Chitra Subramanian
+Role: Ruby on Rails Engineer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: chitra_subramanian@example.com
+
+SUMMARY
+Results-driven Ruby on Rails Engineer with 5 years of hands-on industry experience specializing in Ruby, Rails, PostgreSQL, Sidekiq.
+
+TECHNICAL SKILLS
+Ruby, Rails, PostgreSQL, Sidekiq, Heroku, JavaScript
+
+EXPERIENCE
+- Ruby on Rails Engineer at BluePeak Commerce (2 yrs)
+  * 5 years building full-stack Rails monoliths with minimal JS.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at PayGrid Solutions (3 yrs)
+  * Built core application modules using Ruby, Rails, PostgreSQL.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Sc in Computer Science

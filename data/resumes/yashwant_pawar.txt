@@ -1,0 +1,22 @@
+Yashwant Pawar
+Role: Site Reliability Engineer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: yashwant_pawar@example.com
+
+SUMMARY
+Results-driven Site Reliability Engineer with 5 years of hands-on industry experience specializing in Kubernetes, AWS, Go, Grafana.
+
+TECHNICAL SKILLS
+Kubernetes, AWS, Go, Grafana, Incident Response
+
+EXPERIENCE
+- Site Reliability Engineer at PayGrid Solutions (2 yrs)
+  * 5 years maintaining 99.99% SLA uptime for cloud infrastructure.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at OrbitStack Software (3 yrs)
+  * Built core application modules using Kubernetes, AWS, Go.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Sc in Computer Science

@@ -1,0 +1,22 @@
+Harish Pillai
+Role: Database Administrator
+Total Experience: 8 years
+Location: Bengaluru, India
+Email: harish_pillai@example.com
+
+SUMMARY
+Results-driven Database Administrator with 8 years of hands-on industry experience specializing in Oracle, PostgreSQL, Performance Tuning, PL/SQL.
+
+TECHNICAL SKILLS
+Oracle, PostgreSQL, Performance Tuning, PL/SQL, Backup & Recovery
+
+EXPERIENCE
+- Database Administrator at BluePeak Commerce (4 yrs)
+  * 8 years administering mission-critical relational databases.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at MetricFlow Inc. (4 yrs)
+  * Built core application modules using Oracle, PostgreSQL, Performance Tuning.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

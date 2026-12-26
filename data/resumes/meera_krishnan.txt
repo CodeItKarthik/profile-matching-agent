@@ -1,0 +1,22 @@
+Meera Krishnan
+Role: Senior Software Engineer - Frontend
+Total Experience: 6 years
+Location: Bengaluru, India
+Email: meera_krishnan@example.com
+
+SUMMARY
+Results-driven Senior Software Engineer - Frontend with 6 years of hands-on industry experience specializing in React, TypeScript, Next.js, AWS.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, AWS, Redux Toolkit, Storybook
+
+EXPERIENCE
+- Senior Software Engineer - Frontend at FinEdge Technologies (3 yrs)
+  * Owned checkout and subscription web apps serving 1.5M monthly active users.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at OrbitStack Software (3 yrs)
+  * Built core application modules using React, TypeScript, Next.js.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.E. in Information Technology

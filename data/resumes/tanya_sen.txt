@@ -1,0 +1,22 @@
+Tanya Sen
+Role: iOS Swift Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: tanya_sen@example.com
+
+SUMMARY
+Results-driven iOS Swift Developer with 4 years of hands-on industry experience specializing in Swift, SwiftUI, UIKit, Xcode.
+
+TECHNICAL SKILLS
+Swift, SwiftUI, UIKit, Xcode, CoreData
+
+EXPERIENCE
+- iOS Swift Developer at BluePeak Commerce (2 yrs)
+  * 4 years building native iOS applications.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at PayGrid Solutions (2 yrs)
+  * Built core application modules using Swift, SwiftUI, UIKit.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

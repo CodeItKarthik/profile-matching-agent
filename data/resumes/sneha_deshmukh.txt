@@ -1,0 +1,19 @@
+Sneha Deshmukh
+Role: Frontend Engineer
+Total Experience: 2 years
+Location: Bengaluru, India
+Email: sneha_deshmukh@example.com
+
+SUMMARY
+Results-driven Frontend Engineer with 2 years of hands-on industry experience specializing in React, TypeScript, Next.js, GraphQL.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, GraphQL, Tailwind CSS
+
+EXPERIENCE
+- Frontend Engineer at OrbitStack Software (1 yrs)
+  * 2 years of strong modern React/TypeScript experience; slightly below the 3+ years experience bar.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+
+EDUCATION
+B.E. in Information Technology

@@ -1,0 +1,22 @@
+Pranav Gokhale
+Role: Android Kotlin Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: pranav_gokhale@example.com
+
+SUMMARY
+Results-driven Android Kotlin Developer with 4 years of hands-on industry experience specializing in Kotlin, Jetpack Compose, Android SDK, Retrofit.
+
+TECHNICAL SKILLS
+Kotlin, Jetpack Compose, Android SDK, Retrofit, MVVM
+
+EXPERIENCE
+- Android Kotlin Developer at CloudPulse Systems (2 yrs)
+  * 4 years building native Android fintech apps.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at NexaData Labs (2 yrs)
+  * Built core application modules using Kotlin, Jetpack Compose, Android SDK.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems

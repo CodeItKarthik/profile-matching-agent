@@ -1,0 +1,3 @@
+Senior Frontend Engineer
+Must-Have: React, TypeScript, 3+ years of frontend engineering experience.
+Nice-to-Have: Next.js, GraphQL, AWS.

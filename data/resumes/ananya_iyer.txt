@@ -1,0 +1,22 @@
+Ananya Iyer
+Role: Senior React Developer
+Total Experience: 5 years
+Location: Bengaluru, India
+Email: ananya_iyer@example.com
+
+SUMMARY
+Results-driven Senior React Developer with 5 years of hands-on industry experience specializing in React, TypeScript, Next.js, Tailwind CSS.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, Tailwind CSS, CI/CD, Playwright
+
+EXPERIENCE
+- Senior React Developer at PayGrid Solutions (2 yrs)
+  * Migrated legacy Angular portal to Next.js and TypeScript, improving Core Web Vitals to 98/100.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at FinEdge Technologies (3 yrs)
+  * Built core application modules using React, TypeScript, Next.js.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science

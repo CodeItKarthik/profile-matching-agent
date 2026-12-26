@@ -1,0 +1,22 @@
+Karthik Reddy
+Role: Frontend Developer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: karthik_reddy@example.com
+
+SUMMARY
+Results-driven Frontend Developer with 4 years of hands-on industry experience specializing in React, JavaScript, Redux, HTML5.
+
+TECHNICAL SKILLS
+React, JavaScript, Redux, HTML5, CSS3, REST APIs
+
+EXPERIENCE
+- Frontend Developer at NexaData Labs (2 yrs)
+  * 4 years building React SPAs in plain JavaScript; strong UI polish but no production TypeScript or Next.js.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at PayGrid Solutions (2 yrs)
+  * Built core application modules using React, JavaScript, Redux.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+B.Sc in Computer Science

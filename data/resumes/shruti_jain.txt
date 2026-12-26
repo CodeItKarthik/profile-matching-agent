@@ -1,0 +1,22 @@
+Shruti Jain
+Role: QA Automation Engineer
+Total Experience: 4 years
+Location: Bengaluru, India
+Email: shruti_jain@example.com
+
+SUMMARY
+Results-driven QA Automation Engineer with 4 years of hands-on industry experience specializing in Selenium, Playwright, Java, Cypress.
+
+TECHNICAL SKILLS
+Selenium, Playwright, Java, Cypress, Postman, JIRA
+
+EXPERIENCE
+- QA Automation Engineer at MetricFlow Inc. (2 yrs)
+  * 4 years writing automated UI and API regression suites.
+  * Collaborated with product and backend teams to ship reliable, well-tested features.
+- Software Engineer at OrbitStack Software (2 yrs)
+  * Built core application modules using Selenium, Playwright, Java.
+  * Improved code quality through automated testing, code reviews, and CI/CD pipelines.
+
+EDUCATION
+M.Tech in Software Systems
